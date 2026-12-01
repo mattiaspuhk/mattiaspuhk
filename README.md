@@ -1,6 +1,4 @@
-Hi, I'm Mattias. I'm a full-stack engineer from Estonia, now in London for an MSc in Management of Information Systems and Digital Innovation at LSE.
-
-Before that I spent almost two years at RingIT in Tallinn, building AI features. My bachelor's thesis compared LLM answers with no retrieval, vector RAG and graph-enhanced RAG.
+Hi, I'm Mattias. I'm a product engineer from Estonia.
 
 ### Projects
 
